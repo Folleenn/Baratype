@@ -4,7 +4,7 @@
 
 Игра работает в браузере, офлайн, без сборки и зависимостей.
 
-**Играть онлайн:** https://folleenn.github.io/LastType/
+**Играть онлайн:** https://folleenn.github.io/Baratype/
 
 ![BARATYPE](docs/screenshot.jpg)
 
