@@ -1171,7 +1171,7 @@ loadBest();
 setupCanvas();
 newGame();
 log('──────────────────────────────', 'help');
-log('   L A S T T Y P E', 'good');
+log('   B A R A T Y P E', 'good');
 log('   текстовый симулятор подлодки', 'help');
 log('──────────────────────────────', 'help');
 log('Радар активен. Введите help для справки.', 'info');

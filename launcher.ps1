@@ -1,4 +1,4 @@
-﻿# LASTTYPE launcher
+﻿# BARATYPE launcher
 # Первый запуск: выбор браузера. Дальше: открывает игру в выбранном браузере.
 param(
   [switch]$Setup,
@@ -18,7 +18,7 @@ $conf = Join-Path $root 'launcher.conf'
 $logFile = Join-Path $root 'launcher.log'
 
 if (-not (Test-Path $game)) {
-  [Windows.Forms.MessageBox]::Show("Не найден index.html рядом с лаунчером:`n$game", 'LASTTYPE') | Out-Null
+  [Windows.Forms.MessageBox]::Show("Не найден index.html рядом с лаунчером:`n$game", 'BARATYPE') | Out-Null
   exit 1
 }
 
@@ -113,7 +113,7 @@ function Save-Choice($choice) {
 
 function Show-Error($message) {
   try {
-    [Windows.Forms.MessageBox]::Show($message, 'LASTTYPE', 'OK', 'Error') | Out-Null
+    [Windows.Forms.MessageBox]::Show($message, 'BARATYPE', 'OK', 'Error') | Out-Null
   } catch {
     Set-Content -Path $logFile -Value $message -Encoding UTF8
   }
@@ -121,7 +121,7 @@ function Show-Error($message) {
 
 function New-BrowserForm($browsers, $preselect) {
   $form = New-Object Windows.Forms.Form
-  $form.Text = 'LASTTYPE'
+  $form.Text = 'BARATYPE'
   $form.ClientSize = New-Object Drawing.Size(520, 380)
   $form.StartPosition = 'CenterScreen'
   $form.MaximizeBox = $false
