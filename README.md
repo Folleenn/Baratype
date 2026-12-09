@@ -4,6 +4,8 @@
 
 Игра работает в браузере, офлайн, без сборки и зависимостей.
 
+**Играть онлайн:** https://folleenn.github.io/LastType/
+
 ![LASTTYPE](docs/screenshot.jpg)
 
 ## Как играть
